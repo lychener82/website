@@ -112,3 +112,7 @@ img:not(.preview):not(#viewer) {
         max-width: 500px;
     }
 }
+
+p.compact {
+    margin: 0 0 3px 0;
+}
