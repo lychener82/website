@@ -114,5 +114,5 @@ img:not(.preview):not(#viewer) {
 }
 
 p.compact {
-    margin: 0 0 3px 0;
+    margin: 0 0 1px 0;
 }
